@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#FFFFFF"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!--    title-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About Info"
+        android:textStyle="bold"
+        android:textSize="28sp"
+        android:textColor="#111111"
+        android:layout_marginBottom="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@android:color/white"
+            android:elevation="6dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/textview"
+                android:text="Welcome to our eCommerce app, a single and user friendly platform designed to make online shopping easy and accessible for everyone, users can quickly sign up to create an account, securely sign in, and browse a wide range of products with detailed description and images. Our seamless checkout process allows customers to pay conveniently through M-pesa"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="6dp"/>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:id="@+id/speechButton"
+                android:text="LISTEN"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_margin="24dp"
+                android:background="@drawable/modern_button"/>
+
+        </LinearLayout>
+
+
+</LinearLayout>
